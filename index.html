@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>싹딜 인터넷 광고 1차 시안</title>
+<meta name="claude:search" content="싹딜 인터넷 가입 세로형 숏폼 광고의 1차 시안 검토 페이지입니다. 완성본 영상을 재생하고, 컷별 원본 영상과 자막 대본, 제작 메모와 다음 수정 계획을 확인할 수 있습니다. 네이비와 민트 색의 브랜드 톤으로 꾸민 영상 스토리보드이자 광고 시안 리뷰 페이지입니다.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;900&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#07112e);--ink:light-dark(#0b1530,#eef2fb);--sub:light-dark(#4a5672,#a8b3cf);--navy:#061d57;--mint:#10dcd8;--line:light-dark(#e3e8f2,#1c2a52);--card:light-dark(#f4f7fb,#0d1b44)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "Noto Sans KR","Apple SD Gothic Neo","Malgun Gothic",sans-serif;overflow-x:clip;word-break:keep-all}
+.band{padding-block:clamp(28px,4vw,56px);padding-inline:max(5vw,16px)}
+.wrap{max-width:1180px;margin:0 auto}
+h1,h2{line-height:1.12;margin:0}
+h1{font-size:clamp(30px,4.6vw,46px);font-weight:900}
+h2{font-size:clamp(22px,2.6vw,30px);font-weight:900;margin-bottom:18px}
+p{margin:0}
+video{display:block;width:100%;height:100%;object-fit:cover;background:#000}
+
+/* hero */
+.hero{background:var(--navy);color:#fff}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,340px) minmax(0,1fr);gap:clamp(24px,5vw,64px);align-items:center}
+.phone{aspect-ratio:9/16;border-radius:22px;overflow:hidden;border:3px solid var(--mint);box-shadow:0 18px 50px rgba(0,0,0,.35)}
+.hero img{width:150px;margin-bottom:22px;background:#fff;border-radius:12px;padding:8px 14px}
+.hero .lead{font-size:17px;color:#c9d6f5;margin-top:16px;max-width:36em}
+.facts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:28px}
+.facts div{border-top:2px solid var(--mint);padding-top:10px}
+.facts b{display:block;font-size:26px;font-weight:900;color:#fff}
+.facts span{font-size:13.5px;color:#a9b8e0}
+.status{display:inline-block;margin-top:22px;background:var(--mint);color:var(--navy);font-weight:700;font-size:14px;padding:6px 14px;border-radius:99px}
+
+/* flow */
+.flow{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:14px}
+.cut{background:var(--card);border-radius:14px;overflow:hidden;border:1px solid var(--line)}
+.cut .v{aspect-ratio:9/16;position:relative;background:#000}
+.cut .t{position:absolute;left:8px;top:8px;background:rgba(6,29,87,.8);color:#fff;font-size:13px;font-weight:700;padding:2px 9px;border-radius:99px}
+.cut .m{padding:12px 12px 14px}
+.cut .s{font-size:13.5px;color:var(--sub)}
+.cut q{display:block;quotes:none;font-weight:700;font-size:15px;line-height:1.45;margin-top:6px}
+.end{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;height:100%;background:#f6f7f4;color:#111;text-align:center;padding:10px}
+.end p{font-weight:900;font-size:15px;line-height:1.35}
+.end img{width:72%}
+.end i{font-style:normal;background:#111;color:#fff;font-size:11.5px;font-weight:700;padding:5px 10px;border-radius:99px}
+
+/* notes */
+.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(20px,4vw,48px)}
+ul{margin:0;padding-left:1.1em}
+li{margin:6px 0}
+li b{color:var(--ink)}
+.next li::marker{color:var(--mint)}
+.note{font-size:14px;color:var(--sub);margin-top:14px}
+.alt{background:var(--card)}
+.bar{display:flex;height:14px;border-radius:99px;overflow:hidden;margin:14px 0 8px}
+.bar span{display:block}
+.legend{display:flex;flex-wrap:wrap;gap:6px 16px;font-size:13.5px;color:var(--sub)}
+.legend i{display:inline-block;width:10px;height:10px;border-radius:3px;margin-right:6px;vertical-align:middle}
+
+@media(max-width:980px){.flow{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:720px){.hero .wrap{grid-template-columns:minmax(0,1fr)}.phone{max-width:300px;margin:0 auto}.two{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:460px){.flow{grid-template-columns:repeat(2,minmax(0,1fr))}.facts b{font-size:21px}}
+</style>
+</head>
+<body>
+
+<section class="band hero">
+  <div class="wrap">
+    <div class="phone"><video src="final.mp4" controls playsinline preload="metadata" poster=""></video></div>
+    <div>
+      <img src="logo.png" alt="싹딜">
+      <h1>인터넷 가입 숏폼 광고<br>1차 시안</h1>
+      <p class="lead">"약정 만료 → 혼자 검색 → 연락 폭주 → 지쳐서 폰을 엎음 → 싹딜이 대신 비교" 흐름으로 만든 세로형 광고 초안입니다. 구성과 대본을 확인하는 용도이고, 화질과 디테일은 크레딧 충전 후 보완할 예정입니다.</p>
+      <div class="facts">
+        <div><b>약 24초</b><span>세로 9:16 · 720p</span></div>
+        <div><b>5컷 + 엔딩</b><span>AI 생성 영상 + 자막</span></div>
+        <div><b>무음</b><span>음악·내레이션 미적용</span></div>
+      </div>
+      <span class="status">검토용 초안 · 12월 23일 이후 수정 재개</span>
+    </div>
+  </div>
+</section>
+
+<section class="band">
+  <div class="wrap">
+    <h2>컷 구성과 대본</h2>
+    <div class="flow" id="flow"></div>
+    <p class="note">카드 영상은 자막이 없는 원본 컷입니다. 자막이 들어간 결과는 위 완성본에서 볼 수 있습니다.</p>
+  </div>
+</section>
+
+<section class="band alt">
+  <div class="wrap two">
+    <div>
+      <h2>1차 시안에서 정한 것</h2>
+      <ul>
+        <li><b>인물 없이</b> 손·기기·공간만으로 감정을 표현</li>
+        <li><b>밤 → 다음 날 낮 → 아침</b>으로 시간 흐름을 나눠 답답함에서 해결로 전환</li>
+        <li>참고한 타사 광고와 겹치지 않도록 <b>3번 컷(연락 폭주)</b>을 "책상 위에서 혼자 진동하는 폰"으로 새로 연출</li>
+        <li>2번 컷은 노트북 검색 장면으로 교체, 비현실적인 효과가 나오는 뒷부분은 잘라 <b>2.8초만 사용</b></li>
+        <li>2번 컷 화면의 <b>검색 사이트 로고는 흐림 처리</b></li>
+        <li>자막: Pretendard 굵은체, 반투명 네이비 바탕 위 흰 글씨, "싹딜"만 민트 강조</li>
+      </ul>
+    </div>
+    <div>
+      <h2>다음 수정 계획</h2>
+      <ul class="next">
+        <li>전체 <b>화질 개선</b> (1080p 등) 및 컷별 디테일 다듬기</li>
+        <li>컷 사이 <b>책상·소품 배치 통일</b> (3번 → 4번 연결)</li>
+        <li>2번 컷 재생성 검토 (지금은 2.8초로 짧음)</li>
+        <li><b>배경음악·내레이션</b> 추가 (견적: 음악 약 3.5, 내레이션 약 0.9 크레딧)</li>
+        <li>"최대 138만원" 문구는 <b>실제 혜택 조건과 맞는지 확인</b> 후 사용</li>
+      </ul>
+      <p class="note">Higgsfield 크레딧은 12월 23일 충전 예정이라, 그 이후 다시 진행합니다.</p>
+    </div>
+  </div>
+</section>
+
+<section class="band">
+  <div class="wrap">
+    <h2>크레딧 사용 내역 (총 322)</h2>
+    <div class="bar" id="bar"></div>
+    <div class="legend" id="legend"></div>
+    <p class="note">사용 도구: Higgsfield · 영상 모델 Seedance 2.5 (720p). 편집(컷 연결·자막·흐림·엔딩)은 크레딧 없이 진행. 남은 크레딧 약 8.</p>
+  </div>
+</section>
+
+<script>
+{
+  const cuts=[
+    {f:'cut1.mp4',n:'컷 1 · 4초',s:'밤 · 폰 캘린더의 만료일을 누름',q:'인터넷 약정이 곧 만료인데..'},
+    {f:'cut2.mp4',n:'컷 2 · 2.8초',s:'밤 · 노트북으로 하나하나 검색',q:'어디로 가입해야 되는 거지?'},
+    {f:'cut3.mp4',n:'컷 3 · 4초',s:'낮 · 책상 위 폰에 전화·문자가 계속 옴',q:'사은품도 다 다르고.. 너무 복잡하고 어렵네'},
+    {f:'cut4.mp4',n:'컷 4 · 6초',s:'낮 · 울리는 폰을 뒤집어 엎음',q:'최대 혜택 받고 싶은데.. 한 번에 비교하는 곳 없나? / 누가 대신 최대 혜택 좀 알려주면 좋겠다..'},
+    {f:'cut5.mp4',n:'컷 5 · 4초',s:'아침 · 민트색 비교 화면에서 선택',q:'복잡한 비교는 싹딜이 대신. 최대 혜택까지 한 번에.'},
+  ];
+  const esc=t=>t.replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+  const flow=document.getElementById('flow');
+  flow.innerHTML=cuts.map(c=>`<div class="cut"><div class="v"><video src="${c.f}" muted loop playsinline preload="metadata"></video><span class="t">${esc(c.n)}</span></div><div class="m"><span class="s">${esc(c.s)}</span><q>${esc(c.q)}</q></div></div>`).join('')+
+    `<div class="cut"><div class="v"><div class="end"><p>인터넷 가입,<br>이제 싹딜에서</p><img src="logo.png" alt="싹딜"><i>최대 138만원 혜택 확인하기</i></div><span class="t">엔딩 · 3초</span></div><div class="m"><span class="s">로고 + 버튼 문구</span><q>인터넷 가입, 이제 싹딜에서</q></div></div>`;
+  // 카드 영상: 화면에 보일 때만 재생 (2번 컷은 앞 2.8초만 반복)
+  const vids=[...flow.querySelectorAll('video')];
+  const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const io=new IntersectionObserver(es=>es.forEach(e=>{const v=e.target; if(e.isIntersecting&&!reduce){v.play().catch(()=>{})}else v.pause();}),{threshold:.4});
+  vids.forEach(v=>{io.observe(v); if(v.src.endsWith('cut2.mp4')) v.addEventListener('timeupdate',()=>{if(v.currentTime>=2.8) v.currentTime=0;});});
+
+  const spend=[['1차 컷 4개 (이후 교체)',112,'#9aa8c7'],['새 대본 4컷',126,'#061d57'],['3번 컷 재생성 ×2',56,'#10dcd8'],['2번 컷 노트북 버전',28,'#5b7bd5']];
+  const tot=spend.reduce((a,b)=>a+b[1],0);
+  document.getElementById('bar').innerHTML=spend.map(s=>`<span style="width:${s[1]/tot*100}%;background:${s[2]}"></span>`).join('');
+  document.getElementById('legend').innerHTML=spend.map(s=>`<span><i style="background:${s[2]}"></i>${esc(s[0])} ${s[1]}</span>`).join('');
+}
+</script>
+</body>
+</html>
